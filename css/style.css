@@ -155,7 +155,6 @@ nav a, .botao{
 }
 
 .card{
-
     flex: 1;
     min-width: 0;
     background-color: var(--branco);
@@ -171,6 +170,28 @@ nav a, .botao{
     border-radius: px;
 }
 
+.card h3{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;
+font-weight: bold;
+padding: 10px 0;
+
+}
+.card p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px ;
+}
+
+.preco{
+    display: flex;
+justify-content: right;
+align-items: end;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;
+font-weight: bold;
+color: var(--vermelho);
+
+}
 /*RODAPÉ*/
 
 footer{
