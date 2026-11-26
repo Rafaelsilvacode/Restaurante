@@ -127,6 +127,51 @@ nav a.ativo{
     transition: color 0.3s;
 
 }
+
+/*DESTAQUES*/
+.destaques{
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 50px 10px;
+}
+.destaques h2{
+    font-size: 30px;
+    margin-bottom: 20px ;
+
+}
+.destaques h2::after{
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--vermelho);
+    margin-top: 8px;
+
+}
+
+.lista-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card{
+
+    flex: 1;
+    min-width: 0;
+    background-color: var(--branco);
+    border: 1.6px solid var(--marrom-medio);
+    border-radius: 20px;
+    padding: 30px;
+    position: relative;
+}
+.card img{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: px;
+}
+
 /*RODAPÉ*/
 
 footer{
