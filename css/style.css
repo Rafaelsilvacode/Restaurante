@@ -1,3 +1,4 @@
+/*CONFIGURAÇÕES INICIAIS*/
 *{
     box-sizing: border-box;
     margin: 0;
@@ -15,6 +16,7 @@
     --verde-claro: #4CAF50;
     --verde-escuro: #2E7D32;
 }
+
 header{
     color: var(--bege);
 }
@@ -31,6 +33,7 @@ main{
     flex: 1;
 }
 
+/*CABEÇALHO*/
 #topo{
     display: flex;
     align-items: center;
@@ -58,8 +61,9 @@ main{
 }
 
 .texto p{
+    font-family: Arial, Helvetica, sans-serif;
     font-style: italic;
-    font-size: 12px;
+    font-size: 15px;
     color: var(--bege);
 }
 
@@ -85,6 +89,45 @@ nav a.ativo{
     color: var(--amarelo);
     border-bottom: 2px solid var(--amarelo);
 }
+
+/*BANNER*/
+.banner{
+    background-color: var(--marrom-escuro);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1vh;
+    color:var(--bege);
+    font-size: 30px;
+}
+
+.banner span{
+    color: var(--amarelo);
+}
+.banner p{
+    padding: 20px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.botao{
+    display: inline-block;
+    background-color: var(--vermelho);
+    color: var(--bege);
+    text-decoration: none;
+    padding: 15px 50px ;
+    border-radius: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.botao:hover{
+    color: var(--marrom-escuro);
+    transition: color 0.3s;
+
+}
+/*RODAPÉ*/
 
 footer{
     display: flex;
