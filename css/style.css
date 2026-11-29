@@ -1,4 +1,6 @@
-/*CONFIGURAÇÕES INICIAIS*/
+/* ==========================================================================
+   CONFIGURAÇÕES INICIAIS E VARIÁVEIS DE COR
+   ========================================================================== */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -17,6 +19,17 @@
     --verde-escuro: #2E7D32;
 }
 
+/*
+ * Uso adequado de seletores no CSS:
+ * - Identificadores (#id): reservados para elementos únicos na página,
+ *   como o cabeçalho principal (#topo) ou campos específicos de formulário.
+ * - Classes (.classe): utilizadas para padrões visuais reutilizáveis em
+ *   múltiplos elementos e páginas, como .card, .botao e .titulo-secao.
+ */
+
+/* ==========================================================================
+   ESTRUTURA BASE (STICKY FOOTER)
+   ========================================================================== */
 body {
     display: flex;
     flex-direction: column;
@@ -30,7 +43,9 @@ main {
     flex: 1;
 }
 
-/*CABEÇALHO*/
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO (#topo)
+   ========================================================================== */
 #topo {
     display: flex;
     align-items: center;
@@ -60,8 +75,7 @@ main {
     font-size: 28px;
 }
 
-.texto p {
-    font-style: italic;
+.texto em {
     font-size: 15px;
     color: var(--bege);
 }
@@ -76,11 +90,11 @@ nav a {
     color: var(--creme);
     text-decoration: none;
     font-size: 20px;
+    transition: color 0.3s;
 }
 
 nav a:hover {
     color: var(--amarelo);
-    transition: color 0.3s;
 }
 
 nav a.ativo {
@@ -89,7 +103,9 @@ nav a.ativo {
     border-bottom: 2px solid var(--amarelo);
 }
 
-/*BANNER*/
+/* ==========================================================================
+   BANNER PRINCIPAL (HOME) E FAIXA DE TÍTULO (PÁGINAS INTERNAS)
+   ========================================================================== */
 .banner {
     background-color: var(--marrom-escuro);
     display: flex;
@@ -109,157 +125,14 @@ nav a.ativo {
     color: var(--amarelo);
 }
 
-.banner p {
+.banner p{
     padding: 20px;
     font-size: 20px;
 }
 
-.botao {
-    display: inline-block;
-    background-color: var(--vermelho);
-    color: var(--bege);
-    text-decoration: none;
-    padding: 15px 50px;
-    border-radius: 50px;
-    border: none;
-    font-size: 20px;
+.status-casa {
     font-weight: bold;
-}
-
-.botao:hover {
-    color: var(--marrom-escuro);
-    background-color: var(--amarelo);
-
-}
-
-nav a,
-.botao {
-    transition: color 0.3s;
-}
-
-/*titulo-secao*/
-.container {
-    max-width: 1720px;
-    margin: 0 auto;
-    padding: 50px 10px;
-}
-
-.colunas {
-    display: flex;
-    gap: 50px;
-    max-width: 1720px;
-    margin: 0 auto;
-    padding: 50px 10px;
-
-}
-
-.coluna {
-    flex: 1;
-}
-
-.coluna ul {
-    list-style: none;
-    justify-content: center;
-}
-
-.coluna li {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 0;
-    border-bottom: 1px dotted var(--marrom-medio);
-}
-
-
-.coluna li::before {
-    content: "";
-    display: block;
-    width: 10px;
-    height: 10px;
-    background-color: var(--vermelho);
-    border-radius: 50%;
-    margin-right: 100px;
-}
-
-.coluna li span:first-child {
-    flex: 1;
-}
-
-.lista-sobremesas {
-    display: flex;
-    gap: 30px;
-}
-
-.lista-sobremesas .card {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.titulo-secao {
-    font-size: 30px;
-    margin-bottom: 20px;
-
-}
-
-.titulo-secao::after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 4px;
-    background-color: var(--vermelho);
-    margin-top: 8px;
-
-}
-
-.lista-cards {
-    display: flex;
-    gap: 30px;
-}
-
-.card {
-    flex: 1;
-    min-width: 0;
-    background-color: var(--branco);
-    border: 1.6px solid var(--marrom-medio);
-    border-radius: 20px;
-    padding: 25px;
-    position: relative;
-}
-
-.card img {
-    max-width: 100%;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.card h2 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 25px;
-    font-weight: bold;
-    padding: 10px 0;
-
-}
-.card h3 {
-    font-size: 20px;
-    font-weight: bold;
-    padding: 10px 0;
-
-}
-
-.card p {
-    font-size: 15px;
-}
-
-.preco {
-    display: flex;
-    justify-content: right;
-    align-items: end;
-    font-size: 20px;
-    font-weight: bold;
-    color: var(--vermelho);
-
+    color: var(--amarelo);
 }
 
 .faixa-titulo {
@@ -282,46 +155,234 @@ nav a,
     color: var(--marrom-medio);
 }
 
+/* ==========================================================================
+   BOTÕES E COMPONENTES REUTILIZÁVEIS
+   ========================================================================== */
+.botao {
+    display: inline-block;
+    background-color: var(--vermelho);
+    color: var(--bege);
+    text-decoration: none;
+    padding: 15px 50px;
+    border-radius: 50px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.botao:hover {
+    color: var(--marrom-escuro);
+    background-color: var(--amarelo);
+}
+
+.container {
+    max-width: 1720px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.titulo-secao {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.titulo-secao::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--vermelho);
+    margin-top: 8px;
+}
+
+/* ==========================================================================
+   CARDS E DESTAQUES
+   ========================================================================== */
+.lista-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--branco);
+    border: 1.6px solid var(--marrom-medio);
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Efeito visual suave ao passar o cursor sobre os cards */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(59, 36, 23, 0.14);
+}
+
+.card img {
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.preco {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--vermelho);
+}
+
+/* ==========================================================================
+   CARDÁPIO (COLUNAS, LISTAS E SOBREMESAS)
+   ========================================================================== */
+.colunas {
+    display: flex;
+    gap: 50px;
+}
+
+.coluna {
+    flex: 1;
+}
+
+.coluna ul {
+    list-style: none;
+}
+
+.coluna li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--marrom-medio);
+}
+
+.coluna li::before {
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: var(--vermelho);
+    border-radius: 50%;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.coluna li span:first-child {
+    flex: 1;
+}
+
+/* Lista ordenada (<ol>) de montagem do lanche */
+.passo-a-passo {
+    padding-left: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.lista-sobremesas {
+    display: flex;
+    gap: 30px;
+}
+
+.lista-sobremesas .card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+/* ==========================================================================
+   GALERIA DE FOTOS (<figure> e <figcaption>)
+   ========================================================================== */
 .galeria {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    gap: 20px;
 }
 
+.galeria figure.card {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.galeria figure.card img {
+    width: 100%;
+    display: block;
+}
+
+.galeria figcaption {
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--marrom-medio);
+    text-align: center;
+}
+
+/* ==========================================================================
+   PÁGINA SOBRE (HISTÓRIA, LISTA DE DEFINIÇÃO E TABELA DE HORÁRIOS)
+   ========================================================================== */
 .sobre-grid {
     display: flex;
-    gap: 350px;
+    gap: 40px;
     align-items: flex-start;
 }
 
-.sobre-grid>* {
+.sobre-grid > * {
     flex: 1;
 }
 
 .sobre-texto p {
     font-size: 17px;
-    font-weight: 200;
+    line-height: 1.6;
 }
 
 dl {
     display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 12px 60px;
+    grid-template-columns: 180px 1fr;
+    gap: 12px 24px;
 }
 
 dt {
     font-weight: bold;
-
 }
 
 dd {
-    font-weight: 100;
-    color: var(--marrom-medio)
+    color: var(--marrom-medio);
 }
 
+/* Tabela de horários com bordas nítidas */
 .tabela {
     width: 100%;
     border-collapse: collapse;
+    border: 1px solid var(--marrom-medio);
     background-color: var(--branco);
     font-size: 20px;
 }
@@ -329,73 +390,83 @@ dd {
 caption {
     font-size: 18px;
     font-style: italic;
+    margin-bottom: 10px;
+}
+
+th,
+td {
+    border: 1px solid var(--marrom-medio);
+    padding: 12px;
 }
 
 th {
-    padding: 12px;
     background-color: var(--marrom-escuro);
     color: var(--bege);
 }
 
-td {
-    padding: 12px;
-    align-items: center;
-}
-
 tbody {
     text-align: center;
-
 }
 
 tbody tr:nth-child(even) {
     background-color: var(--bege);
 }
 
+/* ==========================================================================
+   PÁGINA CONTATO (FORMULÁRIO E INFORMAÇÕES)
+   ========================================================================== */
 .contato-grid {
     display: flex;
-    gap: 350px;
+    gap: 40px;
     align-items: flex-start;
 }
 
-.contato-grid>* {
+.contato-grid > * {
     flex: 1;
 }
-
 
 .campo {
     margin-bottom: 20px;
 }
 
 .campo label {
-    display: flex;
+    display: block;
     font-weight: bold;
-    margin-bottom: 10px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+
+.campo label:first-child {
+    margin-top: 0;
 }
 
 .campo input,
 .campo select,
 .campo textarea {
     width: 100%;
-    padding: 20px;
-    border: none;
+    padding: 16px 20px;
+    border: 1px solid var(--bege);
     border-radius: 20px;
     background-color: var(--creme);
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 15px;
 }
 
+/* Feedback visual de foco (:focus) para navegação por teclado e acessibilidade */
 .campo input:focus,
 .campo select:focus,
 .campo textarea:focus {
-    outline: none;
+    outline: 2px solid var(--vermelho);
+    outline-offset: 2px;
     border-color: var(--marrom-escuro);
+    box-shadow: 0 0 0 3px rgba(200, 50, 30, 0.2);
 }
 
 .lista-contato {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px 16px;
-    margin: 0;
+    margin-top: 16px;
 }
 
 .lista-contato dt {
@@ -415,6 +486,11 @@ tbody tr:nth-child(even) {
     margin: 0;
     text-decoration: none;
 }
+
+.lista-contato a:hover {
+    text-decoration: underline;
+}
+
 .aviso {
     margin-top: 15px;
     font-size: 15px;
@@ -428,8 +504,10 @@ tbody tr:nth-child(even) {
 .aviso-sucesso {
     color: var(--verde-escuro);
 }
-/*RODAPÉ*/
 
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
 footer {
     display: flex;
     align-items: center;
@@ -457,4 +535,73 @@ footer div {
 .copyright {
     color: var(--bege);
     font-size: 12px;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (@media)
+   ========================================================================== */
+@media (max-width: 900px) {
+    #topo {
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .faixa-titulo {
+        padding: 25px 30px;
+    }
+
+    .faixa-titulo h1 {
+        font-size: 36px;
+    }
+
+    .lista-cards,
+    .lista-sobremesas,
+    .colunas,
+    .sobre-grid,
+    .contato-grid {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    dl {
+        grid-template-columns: 140px 1fr;
+        gap: 10px 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .marca {
+        gap: 16px;
+    }
+
+    .marca span {
+        font-size: 24px;
+    }
+
+    .galeria,
+    .lista-contato {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-dir {
+        text-align: center;
+    }
 }
