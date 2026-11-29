@@ -121,6 +121,7 @@ nav a.ativo {
     text-decoration: none;
     padding: 15px 50px;
     border-radius: 50px;
+    border: none;
     font-size: 20px;
     font-weight: bold;
 }
@@ -190,7 +191,7 @@ nav a,
 
 .lista-sobremesas .card {
     display: flex;
-    justify-content:space-between;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -232,6 +233,13 @@ nav a,
     border-radius: 8px;
 }
 
+.card h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px 0;
+
+}
 .card h3 {
     font-size: 20px;
     font-weight: bold;
@@ -272,15 +280,139 @@ nav a,
     font-size: 20px;
     color: var(--marrom-medio);
 }
-.galeria{
+
+.galeria {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
 }
 
-.sobre{
-    font-size: 25px;
+.sobre-grid {
+    display: flex;
+    gap: 350px;
+    align-items: flex-start;
+}
+
+.sobre-grid>* {
+    flex: 1;
+}
+
+.sobre-texto p {
+    font-size: 17px;
     font-weight: 200;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 12px 60px;
+}
+
+dt {
+    font-weight: bold;
+
+}
+
+dd {
+    font-weight: 100;
+    color: var(--marrom-medio)
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--branco);
+    font-size: 20px;
+}
+
+caption {
+    font-size: 18px;
+    font-style: italic;
+}
+
+th {
+    padding: 12px;
+    background-color: var(--marrom-escuro);
+    color: var(--bege);
+}
+
+td {
+    padding: 12px;
+    align-items: center;
+}
+
+tbody {
+    text-align: center;
+
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--bege);
+}
+
+.contato-grid {
+    display: flex;
+    gap: 350px;
+    align-items: flex-start;
+}
+
+.contato-grid>* {
+    flex: 1;
+}
+
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: flex;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 600px;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--creme);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--marrom-escuro);
+}
+
+.lista-contato {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 20px 16px;
+    margin: 0;
+}
+
+.lista-contato dt {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--vermelho);
+    margin-bottom: 6px;
+}
+
+.lista-contato dd,
+.lista-contato a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--marrom-escuro);
+    margin: 0;
+    text-decoration: none;
 }
 /*RODAPÉ*/
 

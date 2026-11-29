@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Brasa &amp; Pão</title>
+    <title>Contato | Brasa &amp; Pão</title>
     <link rel="icon" href="img/logo.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -36,12 +36,75 @@
             <h1>Contato e reservas</h1>
             <p>Reserve sua mesa ou mande sua mensagem</p>
         </section>
-    </main>
 
+        <section class="container">
+            <div class="contato-grid">
+                <div class="card">
+                    <h2 id="titulo-form">Formulário de reserva</h2>
+                    <form id="form">
+                        <div class="campo">
+
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" required>
+
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+
+                            <label for="numero-pessoas">Número de pessoas</label>
+                            <select nameid="numero-pessoas" required>
+                                <option value="">Selecione...</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                            </select>
+
+                            <label for="mensagem">Mensagem</label>
+                            <textarea name="mensagem" id="mensagem"></textarea>
+                        </div>
+                        <button class="botao" type="submit">Enviar reserva</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <div class="card-contato">
+                        <h2>Fale com a gente</h2>
+                        <dl class="lista-contato">
+                            <div>
+                                <dt>Endereço</dt>
+                                <dd>Rua das Brasas, 123 - Belo Horizonte/MG</dd>
+                            </div>
+                            <div>
+                                <dt>Telefone/Whatsapp</dt>
+                                <dd>(31) 99999-0000</dd>
+                            </div>
+                            <div>
+                                <dt>E-mail</dt>
+                                <dd>contato@brasaepao.com.br</dd>
+                            </div>
+                            <div>
+                                <dt>Redes sociais</dt>
+                                <dd>
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">@brasaepao no
+                                        Instagram</a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
     <footer>
         <div class="footer-esq">
             <strong>Brasa &amp; Pão</strong>
-            <p>Rua da brasa, 123 - Belo Horizonte/MG</p>
+            <p>Rua das brasas, 123 - Belo Horizonte/MG</p>
         </div>
         <div class="footer-cen">
             <p>Ter a Dom: 18h às 23h</p>
