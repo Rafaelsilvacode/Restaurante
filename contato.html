@@ -54,7 +54,7 @@
                             <input type="tel" id="telefone" name="telefone" required>
 
                             <label for="numero-pessoas">Número de pessoas</label>
-                            <select nameid="numero-pessoas" required>
+                            <select name="numero-pessoas" id="numero-pessoas" required>
                                 <option value="">Selecione...</option>
                                 <option value="1">1</option>
                                 <option value="2">2</option>
@@ -64,10 +64,33 @@
                                 <option value="6">6</option>
                             </select>
 
+                            <label for="dia-reserva">Dia da reserva (Terça a Domingo)</label>
+                            <select id="dia-reserva" name="dia-reserva" required>
+                                <option value="">Selecione o dia...</option>
+                                <option value="terca">Terça-feira</option>
+                                <option value="quarta">Quarta-feira</option>
+                                <option value="quinta">Quinta-feira</option>
+                                <option value="sexta">Sexta-feira</option>
+                                <option value="sabado">Sábado</option>
+                                <option value="domingo">Domingo</option>
+                            </select>
+
+                            <label for="horario-reserva">Horário (18h às 23h)</label>
+                            <select id="horario-reserva" name="horario-reserva" required>
+                                <option value="">Selecione o horário...</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                                <option value="23:00">23:00</option>
+                            </select>
+
                             <label for="mensagem">Mensagem</label>
                             <textarea name="mensagem" id="mensagem"></textarea>
                         </div>
                         <button class="botao" type="submit">Enviar reserva</button>
+                        <p id="aviso-reserva" class="aviso" aria-live="polite"></p>
                     </form>
                 </div>
 
@@ -114,6 +137,7 @@
             <p>(31) 99999-0000</p>
         </div>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
